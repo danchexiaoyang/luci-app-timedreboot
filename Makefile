@@ -34,4 +34,4 @@ rm -f /tmp/luci-indexcache
 exit 0
 endef
 
-$(eval $(call BuildPackage,$(PKG_NAME)))
+# call BuildPackage - OpenWrt buildroot signature
